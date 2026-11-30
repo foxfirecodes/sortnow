@@ -1,0 +1,16 @@
+[targets.linux-x86_64]
+files = ["target/x86_64-unknown-linux-gnu/release/sortnow"]
+command = ["target/x86_64-unknown-linux-gnu/release/sortnow"]
+
+[targets.linux-aarch64]
+files = ["target/aarch64-unknown-linux-gnu/release/sortnow"]
+command = ["target/aarch64-unknown-linux-gnu/release/sortnow"]
+
+[targets.macos-x86_64]
+files = ["target/x86_64-apple-darwin/release/sortnow"]
+command = ["target/x86_64-apple-darwin/release/sortnow"]
+
+[targets.macos-aarch64]
+files = ["target/aarch64-apple-darwin/release/sortnow"]
+command = ["target/aarch64-apple-darwin/release/sortnow"]
+

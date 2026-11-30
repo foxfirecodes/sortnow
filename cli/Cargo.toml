@@ -1,0 +1,9 @@
+[package]
+name = "sortnow"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2"
+tempfile = "3"
+unicode-width = "0.2"

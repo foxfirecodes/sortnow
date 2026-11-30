@@ -1,0 +1,15 @@
+[tools]
+rust = "1.100.1"
+zig = "0.17.1"
+"cargo:cargo-zigbuild" = "0.24.1"
+
+[tasks.setup]
+description = "Install the four Rust target standard libraries"
+raw = true
+run = "rustup target add x86_64-unknown-linux-gnu aarch64-unknown-linux-gnu x86_64-apple-darwin aarch64-apple-darwin"
+
+[tasks.dist]
+description = "Build all four release binaries for DevPlay"
+depends = ["setup"]
+raw = true
+run = "cargo xtask dist"
