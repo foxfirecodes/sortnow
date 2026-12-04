@@ -1,3 +1,5 @@
+![demo](.github/demo.svg)
+
 # sortnow
 
 `sortnow` runs GNU `sort` and redraws the sorted result while records arrive on an interactive terminal.
